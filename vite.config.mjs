@@ -43,7 +43,7 @@ function resendDevPlugin(apiKey) {
             const currentKey = apiKey || process.env.RESEND_API_KEY
             if (!currentKey) {
               res.statusCode = 500
-              res.end(JSON.stringify({ success: false, error: 'RESEND_API_KEY is not configured in .env' }))
+              res.end(JSON.stringify({ success: false, error: 'Email service is temporarily unavailable. Please try again later.' }))
               return
             }
 

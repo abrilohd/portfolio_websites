@@ -1427,10 +1427,6 @@
     font-size: 0.8125rem !important;
   }
 
-  section#contact .rounded-xl {
-    padding: 12px 16px;
-  }
-
   section#contact form {
     padding: 20px;
   }

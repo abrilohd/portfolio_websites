@@ -3,7 +3,7 @@ export const identity = {
   title: 'Software Engineer',
   subtitle:
     'Built around your problem, ready for what comes next.',
-  tagline: 'Reliable web applications, mobile platforms, and production AI products.',
+  tagline: 'Reliable web platforms, mobile apps, and production AI products, built for real business impact.',
 
   roles: [
     'Full Stack Developer',
@@ -16,13 +16,13 @@ export const identity = {
   email: 'abrsh067@gmail.com',
 
   available: true,
-  availabilityText: 'Open to  Software Engineer, Full Stack, Mobile & AI Product opportunities',
+  availabilityText: 'Open to Software Engineer, Full Stack, Mobile & AI Product opportunities',
 
   manifesto:
-    'I build reliable web platforms, responsive cross-platform mobile applications, and production AI products that solve genuine business problems. From clean user interfaces to resilient backend architectures and cloud deployments, I take products end to end with an uncompromising focus on stability, security, and measurable client value.',
+    'I partner with teams and clients to build reliable web platforms, cross platform mobile applications, and production AI products that solve real business problems. With senior level ownership from discovery to deployment, I deliver clean user experiences, resilient backend systems, and cloud ready architectures focused on security, stability, and measurable outcomes.',
 
   philosophy:
-    'Great software engineering balances user experience with architectural discipline. Whether developing full stack web platforms, Building smooth mobile apps, or deploying production grade AI systems, I prioritize maintainable code, resilient APIs, and automated pipelines that run dependably in production without continuous overhead.',
+    'Strong software is built on trust, clarity, and disciplined execution. Whether I’m architecting full stack platforms, shipping polished mobile apps, or integrating AI into production workflows, I prioritize maintainable code, dependable APIs, and scalable infrastructure that teams can confidently grow with.',
 
   focus: [
     'Full-stack web architecture & scalable APIs',

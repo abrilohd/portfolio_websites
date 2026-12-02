@@ -16,7 +16,7 @@ const SOCIAL_LINKS = [
     icon: <FaLinkedin size={15} />,
   },
   {
-    name: 'Twitter / X',
+    name: 'Twitter/X',
     handle: '@abrsh067',
     url: 'https://x.com/abrsh067',
     icon: <FaTwitter size={15} />,
